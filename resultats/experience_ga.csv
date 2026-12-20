@@ -1,0 +1,25 @@
+Dataset,n,Algorithme,Generations,Distance,Temps_s,Ecart_%
+mo14185,20,Nearest Neighbor,0,25404.1,0.0,25.03
+mo14185,20,Genetic Algorithm,100,26259.4,0.0208,29.24
+mo14185,20,Genetic Algorithm,500,24685.8,0.102,21.49
+mo14185,20,Genetic Algorithm,1000,24685.8,0.293,21.49
+mo14185,50,Nearest Neighbor,0,31227.4,0.0001,5.01
+mo14185,50,Genetic Algorithm,100,71198.3,0.0708,139.42
+mo14185,50,Genetic Algorithm,500,48868.9,0.3032,64.33
+mo14185,50,Genetic Algorithm,1000,46792.9,0.7457,57.35
+mo14185,100,Nearest Neighbor,0,55435.2,0.0005,26.41
+mo14185,100,Genetic Algorithm,100,172321.0,0.282,292.94
+mo14185,100,Genetic Algorithm,500,123082.3,0.9723,180.66
+mo14185,100,Genetic Algorithm,1000,103286.2,2.0284,135.52
+mu1979,20,Nearest Neighbor,0,25917.5,0.0,6.81
+mu1979,20,Genetic Algorithm,100,30926.9,0.0269,27.45
+mu1979,20,Genetic Algorithm,500,27583.3,0.1321,13.67
+mu1979,20,Genetic Algorithm,1000,27583.3,0.2762,13.67
+mu1979,50,Nearest Neighbor,0,31152.2,0.0001,3.21
+mu1979,50,Genetic Algorithm,100,64776.6,0.0728,114.61
+mu1979,50,Genetic Algorithm,500,47205.7,0.3571,56.39
+mu1979,50,Genetic Algorithm,1000,40460.0,0.733,34.05
+mu1979,100,Nearest Neighbor,0,44119.9,0.0004,21.54
+mu1979,100,Genetic Algorithm,100,149641.3,0.209,312.24
+mu1979,100,Genetic Algorithm,500,104084.1,0.881,186.74
+mu1979,100,Genetic Algorithm,1000,89222.1,1.6574,145.79

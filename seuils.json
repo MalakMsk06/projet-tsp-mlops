@@ -1,0 +1,5 @@
+{
+  "commentaire": "Seuils de non-régression du mini-benchmark (n = 5 a 8). Valeurs actuelles : ecart moyen NN ~ 4 %, GA ~ 0,05 % ; temps max BF 0,004 s, NN 0,00001 s, GA 0,015 s. Les seuils sont larges pour les machines lentes.",
+  "ecart_moyen_max_pct": {"Nearest Neighbor": 15.0, "Genetic Algorithm": 5.0},
+  "temps_max_s": {"Brute Force": 2.0, "Nearest Neighbor": 0.05, "Genetic Algorithm": 1.0}
+}
