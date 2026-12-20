@@ -1,4 +1,4 @@
-![CI](https://github.com/asmaebattach4-cmyk/projet-tsp/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/MalakMsk06/projet-tsp-mlops/actions/workflows/ci.yml/badge.svg)
 
 # Projet TSP : comparaison de 3 algorithmes sur 2 jeux de données
 
